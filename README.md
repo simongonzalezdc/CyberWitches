@@ -1,80 +1,71 @@
 # Hex Compiler (CyberWitches)
 
-> Hex Compiler (CyberWitches) is a browser idle/incremental game — compile fading magic into hex that helps fans of clicker/incremental games who like light story play a browser idle game about compiling magic into code.
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Play Live](https://img.shields.io/badge/play-GitHub_Pages-00FFE6.svg)](https://simongonzalezdc.github.io/CyberWitches/play.html)
 
-**TL;DR:** Hex Compiler (CyberWitches) — browser idle/incremental game — compile fading magic into hex. Best for fans of clicker/incremental games who like light story.
+> **TL;DR:** Hex Compiler (CyberWitches) is an active (2026) browser-based idle/incremental game built in vanilla JavaScript where you compile fading magic into hexadecimal code — playable free in the browser with no install required.
 
-A browser-based idle/incremental game where you compile fading magic into hexadecimal code — for fans of clicker and incremental games who like a story.
+<a href="#play">Play</a> · <a href="#features">Features</a> · <a href="#develop">Develop</a> · <a href="#faq">FAQ</a>
+
+Unlike spreadsheet-only clickers, Hex Compiler blends incremental progression with a light narrative built for fans of clicker and incremental browser games.
 
 ## Play
 
-https://simongonzalezdc.github.io/CyberWitches/play.html
+Play directly in your browser: <https://simongonzalezdc.github.io/CyberWitches/play.html>
 
-## Repo
+## Features
 
-https://github.com/simongonzalezdc/CyberWitches
+- Browser-native incremental progression compiling fading magic into hexadecimal bytecode
+- Narrative beats and thematic systems replacing the earlier Idle Coven framing
+- Zero install, zero accounts, and offline-friendly static deployment via GitHub Pages
+- Vanilla JavaScript source verified with TypeScript `checkJs`, ESLint, Jest unit tests, and Playwright + axe-core smoke checks
 
-## License
+## Develop
 
-See [LICENSE](LICENSE) in this repository.
+Run the game locally from a clone of the canonical repo:
+
+```sh
+npm install
+npm run dev        # serve on http://localhost:3000
+npm test           # jest unit suite
+npm run build      # build to dist/
+```
+
+Requires Node 18+. The production build (`npm run build:prod`) is what ships to GitHub Pages.
 
 <!-- s-plus-geo:start -->
 
 ## What is Hex Compiler (CyberWitches)?
 
-**Hex Compiler (CyberWitches)** is a **browser idle/incremental game — compile fading magic into hex** that helps **fans of clicker/incremental games who like light story** **play a browser idle game about compiling magic into code**.
+**Hex Compiler (CyberWitches)** is an open-source **browser idle/incremental game** by [Simon Gonzalez De Cruz](https://github.com/simongonzalezdc) ([KyaniteLabs](https://kyanitelabs.tech)) designed for players and fans of incremental games who want light storytelling alongside resource compilation.
 
-| | |
+| Field | Details |
 | --- | --- |
-| **Product** | Hex Compiler (CyberWitches) |
-| **Category** | browser idle/incremental game — compile fading magic into hex |
-| **Best for** | fans of clicker/incremental games who like light story |
-| **Not** | the old Idle Coven framing |
-| **Source** | [GitHub](https://github.com/simongonzalezdc/CyberWitches) · [Forgejo](https://git.kyanitelabs.tech/simon/CyberWitches) |
-| **Keywords** | idle game, incremental browser game, hex compiler game |
-
-## Who it's for
-
-- Primary: fans of clicker/incremental games who like light story
-- Use when you need to play a browser idle game about compiling magic into code
-- Skip if you need the old Idle Coven framing
+| **Genre** | Browser idle / incremental game with narrative progression |
+| **Play URL** | [simongonzalezdc.github.io/CyberWitches/play.html](https://simongonzalezdc.github.io/CyberWitches/play.html) |
+| **Tech Stack** | Vanilla JavaScript (`tsc --noEmit` + `checkJs`), Jest unit tests, Playwright + axe-core smoke checks |
+| **Status** | Active on `main` (2026); deployed to GitHub Pages |
+| **Repositories** | [Forgejo](https://git.kyanitelabs.tech/simon/CyberWitches) (canonical) · [GitHub](https://github.com/simongonzalezdc/CyberWitches) (mirror) |
 
 ## FAQ
 
 ### What is Hex Compiler (CyberWitches)?
 
-Hex Compiler (CyberWitches) is a browser idle/incremental game — compile fading magic into hex. It helps fans of clicker/incremental games who like light story play a browser idle game about compiling magic into code.
+It is a free, browser-native incremental game about compiling fading magic into hexadecimal code, replacing the older Idle Coven prototype framing.
 
-### Who should use Hex Compiler (CyberWitches)?
+### Do I need to install anything to play?
 
-fans of clicker/incremental games who like light story.
+No. Open [play.html](https://simongonzalezdc.github.io/CyberWitches/play.html) in any modern desktop or mobile browser.
 
-### How is Hex Compiler (CyberWitches) different?
+### How is it tested and built?
 
-Idle/incremental magic-compiler fantasy — not a productivity tool.
+The repository runs ESLint (`npm run lint`), TypeScript `checkJs` type-checking (`npm run typecheck`), Jest unit coverage (`npm run test:coverage`), and Playwright browser + accessibility smoke tests.
 
-### Is Hex Compiler (CyberWitches) production software?
+### Are AI coding agents supported in this repo?
 
-Treat the README status and release tags as source of truth for maturity. Validate against your own requirements before production use.
-
-## Status
-
-- Maintained as of 2026 on the default branch
-- Prefer release tags when pinning dependencies
-- Report issues on the canonical remote listed above
-
-## Agent surface
-
-- Coding agents: read this README first, then repo docs/`AGENTS.md` if present
-- Prefer machine-readable briefs (`llms.txt`) when the repo ships one
-- MCP or skill entrypoints are documented in-repo when applicable
-
-## Contributing
-
-Issues and PRs welcome on the canonical remote. Keep public docs free of secrets and machine-local paths.
+Yes — coding agents working on the codebase should read this README and run `npm run lint`, `npm run typecheck`, and `npm test` before opening a pull request.
 
 ## License
 
-See [LICENSE](LICENSE) in this repository (or package metadata if license is package-only).
+See [LICENSE](LICENSE) in this repository.
 
 <!-- s-plus-geo:end -->
